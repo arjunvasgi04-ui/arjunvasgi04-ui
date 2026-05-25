@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am an engineering 2nd year 4th sem  student 
+BE 4th sem student
 
 
 ## 🌐 Socials:
