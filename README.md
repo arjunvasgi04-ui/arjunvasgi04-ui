@@ -1,5 +1,5 @@
 # 💫 About Me:
-BE 4th sem student
+BE 5th sem student
 
 
 ## 🌐 Socials:
